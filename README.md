@@ -11,6 +11,13 @@ This project is a full-stack application with:
 
 ## Prerequisites
 
+### Option 1: Docker (Recommended)
+
+- [Docker](https://docs.docker.com/get-docker/)
+- [Docker Compose](https://docs.docker.com/compose/install/)
+
+### Option 2: Manual Setup
+
 - [Steel Bank Common Lisp (SBCL)](http://www.sbcl.org/)
 - [Quicklisp](https://www.quicklisp.org/beta/)
 - [Node.js](https://nodejs.org/)
@@ -18,7 +25,34 @@ This project is a full-stack application with:
 
 ## Getting Started
 
-### Backend Setup
+### Option 1: Docker Setup (Recommended)
+
+1. Configure ports (optional):
+   ```bash
+   cp .env.example .env
+   ```
+   Then edit the `.env` file if you need to change the default ports.
+
+2. Build and start the application:
+   ```bash
+   make start
+   ```
+
+3. Access the application at `http://localhost:3000` (or your custom frontend port)
+
+4. Stop the application when you're done:
+   ```bash
+   make stop
+   ```
+
+Other useful commands:
+- `make restart`: Restart all services
+- `make logs`: View logs from all containers
+- `make clean`: Remove all containers, images, and volumes
+
+### Option 2: Manual Setup
+
+#### Backend Setup
 
 1. Start SBCL in your terminal:
    ```bash
@@ -35,7 +69,7 @@ This project is a full-stack application with:
    (solver-server:start-server)
    ```
 
-### Frontend Setup
+#### Frontend Setup
 
 1. Navigate to the frontend directory:
    ```bash

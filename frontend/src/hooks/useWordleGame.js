@@ -219,7 +219,7 @@ const useWordleGame = () => {
     }
 
     setGrid(newGrid);
-    setCurrentCol(4);
+    setCurrentCol(0); // Jump to first column
   };
 
   return {
