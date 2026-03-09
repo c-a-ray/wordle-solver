@@ -17,7 +17,7 @@
 (defparameter *words-source* "data/words.txt")
 (defparameter *word-frequencies* nil)
 (defparameter *word-frequencies-source* "data/words-with-frequencies.csv")
-(defparameter *default-suggestions* '("ROATE" "SLATE" "CRANE" "TRACE" "ADIEU"))
+(defparameter *default-suggestions* '("SALET" "SLATE" "RAISE" "CRATE" "IRATE"))
 
 ;; Session helpers
 (defun get-guess-history ()
